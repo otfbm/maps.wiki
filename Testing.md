@@ -1,0 +1,1 @@
+How to run and update tests, and viable criteria for testing.
